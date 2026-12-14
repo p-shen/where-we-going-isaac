@@ -1,0 +1,93 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#fbf5e9" />
+  <title>Where we going, Isaac?</title>
+</head>
+<body>
+  <main>
+
+    <section class="intro" aria-labelledby="title">
+      
+      <h1 id="title"><img src={`${import.meta.env.BASE_URL}img/isaac-logo-96.png`} width="48" height="48" alt="" />Where we going, Isaac?</h1>
+      
+    </section>
+    <section class="picker" aria-label="Choose an outing">
+      <fieldset><legend class="sr-only">Choose half day or full day</legend><div class="modes" style="--selected: 0">
+        <label><input type="radio" name="mode" value="half" checked /><span>Half day</span></label>
+        <label><input type="radio" name="mode" value="full" /><span>Full day</span></label>
+      </div></fieldset>
+      <p id="range" hidden></p>
+      <div id="result" aria-live="polite" aria-atomic="true">
+        <div class="empty">
+          <svg viewBox="0 0 300 170" aria-hidden="true"><circle cx="222" cy="40" r="26" fill="#f4bd4e"/><path d="M20 148 Q60 30 145 138 Q220 55 280 148" fill="#c9d8b5"/><path d="M20 148 Q100 100 280 148" fill="#8cae8b"/><path d="M140 151 Q180 113 150 105 Q115 95 169 75" fill="none" stroke="#fbf5e9" stroke-width="12" stroke-linecap="round"/><path d="M76 110 V63 M59 84 L76 58 L93 84Z" fill="#346353" stroke="#346353" stroke-width="5" stroke-linejoin="round"/><path d="M226 124 V88 M211 108 L226 83 L241 108Z" fill="#346353" stroke="#346353" stroke-width="5" stroke-linejoin="round"/></svg>
+          <h2>Where to today?</h2><p>We’ll pick. You pack the snacks.</p>
+        </div>
+        <article id="destination" hidden>
+          <div class="card-top"><span id="category"></span><span id="distance"></span></div>
+          <p class="eyebrow">TODAY’S PICK</p>
+          <h2 id="name"></h2><p class="place"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="city"></span></p><p id="description"></p>
+          <div class="notes"><h3>For little ones</h3><p id="toddler"></p><h3>Before you go</h3><p id="prep"></p></div>
+          <div class="links"><a id="official">Hours & tickets ↗</a></div>
+        </article>
+      </div>
+      <div class="actions"><a id="map" class="go" hidden>Open in Maps ↗</a><button id="spin" type="button">Pick a place <span aria-hidden="true">↗</span></button></div>
+      
+      <noscript>Please enable JavaScript to spin for an adventure.</noscript>
+    </section>
+    <footer><details><summary>Good to know</summary><p>Half day picks shorter outings, including South OC. Full day picks bigger day trips. Allow extra time for the drive. Check hours, tickets and seasonal events before going, and choose activities that suit your child.</p><p>Updated December 13, 2026. Venue links have the latest details.</p></details></footer>
+  </main>
+  <script>
+    import adventures from '../data/adventures.json';
+    import { createPicker } from '../lib/adventure-picker.mjs';
+    const pick = createPicker(adventures);
+    const el = (id: string) => document.getElementById(id)!;
+    let mode = 'half';
+    document.querySelectorAll<HTMLInputElement>('input[name="mode"]').forEach(input => input.addEventListener('change', () => {
+      mode = input.value;
+      (document.querySelector('.modes') as HTMLElement).style.setProperty('--selected', String(['half', 'full'].indexOf(mode)));
+      el('range').hidden = true;
+      el('destination').hidden = true;
+      el('map').hidden = true;
+      el('spin').classList.remove('secondary');
+      (document.querySelector('.empty') as HTMLElement).hidden = false;
+      el('spin').textContent = 'Pick a place ↗';
+    }));
+    el('spin').addEventListener('click', () => {
+      const item = pick(mode);
+      if (!item) { el('range').hidden = false; el('range').textContent = 'No adventures available yet.'; return; }
+      for (const key of ['name','city','category','description','toddler','prep']) el(key).textContent = item[key];
+      el('distance').textContent = item.halfDay ? 'HALF-DAY FRIENDLY' : 'MAKE A DAY OF IT';
+      (el('map') as HTMLAnchorElement).href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.map)}`;
+      (el('official') as HTMLAnchorElement).href = item.url;
+      (document.querySelector('.empty') as HTMLElement).hidden = true;
+      el('destination').hidden = false;
+      el('map').hidden = false;
+      el('spin').classList.add('secondary');
+      el('spin').textContent = 'Another idea';
+    });
+  </script>
+</body>
+</html>
+<style>
+  :global(*){box-sizing:border-box} :global(body){margin:0;background:#fbf5e9;color:#263e34;font-family:ui-rounded,'Avenir Next',Avenir,system-ui,sans-serif} :global(button),:global(input){font:inherit} :global([hidden]){display:none!important} :global(a){color:inherit} :global(:focus-visible){outline:3px solid #b04726;outline-offset:5px}
+  main{max-width:1100px;margin:auto;padding:30px 32px 24px}header{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:11px;letter-spacing:1.8px;font-weight:750}header a{text-decoration:none;display:flex;align-items:center;gap:12px}.brand-mark{font-size:35px;color:#b04726}.location{font-size:10px}.intro{text-align:center;margin:54px auto 28px}.eyebrow{font-size:10px;font-weight:750;letter-spacing:2px}h1{font-family:Georgia,serif;font-size:clamp(45px,6.5vw,76px);line-height:1.04;letter-spacing:-3px;margin:20px 0}h1 em{font-weight:400;color:#b04726}.subtitle{font-size:16px;line-height:1.7;color:#5c695d}.picker{max-width:530px;margin:auto}fieldset{border:0;padding:0;margin:0}legend{text-align:center;width:100%;font-weight:650;font-size:13px;margin-bottom:14px}.modes{display:flex;padding:5px;background:#eae7d9;border-radius:50px;gap:5px}.modes label{flex:1;position:relative;text-align:center;cursor:pointer}.modes input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}.modes span{display:block;padding:13px 6px;border-radius:30px;font-weight:650;font-size:14px}.modes input:checked+span{background:#304e40;color:white;box-shadow:0 2px 4px #263e341a}.modes input:focus-visible+span{outline:3px solid #b04726;outline-offset:2px}#range{text-align:center;font-size:12px;color:#5c695d;margin:13px 0 22px}#result{background:#fffdf7;border:1px solid #dedfce;border-radius:22px;padding:28px;box-shadow:0 8px 30px #263e3405}.empty{text-align:center}.empty svg{width:240px;max-width:100%;height:140px}h2{font-family:Georgia,serif;font-weight:400;font-size:28px;line-height:1.15;margin:12px 0}.empty h2{font-size:24px}.empty p{font-size:13px;color:#5c695d}.card-top{display:flex;justify-content:space-between;gap:12px;font-size:10px;letter-spacing:1px;margin-bottom:25px}#category{background:#e6eddc;padding:6px 10px;border-radius:20px}#distance{align-self:center;font-size:9px}#description,.notes p{font-size:14px;line-height:1.65}.notes{border-top:1px dashed #c8cebd;margin-top:20px;padding-top:4px}.notes h3{font-size:12px;margin:16px 0 4px}.notes p{margin:0;color:#526154}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.links a{font-size:13px;font-weight:700;text-underline-offset:4px;padding:10px 0;margin-right:12px}button{background:#b04726;color:#fffdf7;border:0;border-radius:16px;width:100%;padding:19px 24px;cursor:pointer;font-weight:700;margin-top:16px;display:flex;justify-content:center;gap:35px;min-height:58px}button:hover{background:#923b20}.small{text-align:center;font-size:11px;color:#5c695d;margin:14px 0}footer{max-width:530px;margin:36px auto 0;text-align:center;font-size:12px;color:#5c695d}footer>span{font-family:Georgia,serif;font-style:italic;font-size:17px}details{margin-top:20px;font-size:11px;line-height:1.7}summary{cursor:pointer;padding:10px}details p{text-align:left}@media(max-width:600px){main{padding:18px 20px}.location{display:none}header{justify-content:center;font-size:10px}.intro{margin-top:16px;margin-bottom:18px}h1{letter-spacing:-2px}.eyebrow{font-size:9px;letter-spacing:1.5px}#result{padding:22px}.subtitle{font-size:14px;margin-bottom:0}.empty svg{height:70px}.empty h2{font-size:22px}h1{margin:12px 0;font-size:42px}.subtitle{line-height:1.4}#result{padding:20px}.notes p{font-size:14px;line-height:1.5}.links{margin-top:12px}.links a{min-height:44px;display:inline-flex;align-items:center}button{position:sticky;bottom:12px;bottom:max(12px,env(safe-area-inset-bottom));box-shadow:0 4px 16px #263e3420}footer{margin-top:28px}}
+
+  .actions{display:flex;gap:12px;margin-top:16px;align-items:stretch}.actions button{margin:0;flex:1;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.2}.go{flex:1;display:flex;align-items:center;justify-content:center;background:#b04726;color:#fffdf7;border-radius:16px;padding:18px 12px;text-decoration:none;font-weight:700;min-height:58px}.go:hover{background:#923b20}.actions button.secondary{background:#eae7d9;color:#263e34;box-shadow:none}.actions button.secondary:hover{background:#dedfce}
+  @media(max-width:600px){.actions{position:sticky;bottom:max(12px,env(safe-area-inset-bottom));background:#fbf5e9;padding:6px;border-radius:20px;box-shadow:0 4px 16px #263e3420}.actions button{position:static;box-shadow:none;font-size:14px;padding:16px 10px}.go{font-size:14px}.intro{margin-bottom:24px}footer{margin-top:18px}}
+
+  .modes{position:relative;isolation:isolate;margin-bottom:18px}
+  .modes::before{content:'';position:absolute;left:5px;top:5px;bottom:5px;width:calc((100% - 15px)/2);border-radius:30px;background:#304e40;box-shadow:0 2px 4px #263e341a;transform:translateX(calc(var(--selected, 0) * (100% + 5px)));transition:transform 240ms cubic-bezier(.22,.68,0,1);z-index:-1;pointer-events:none}
+  .modes input:checked+span{background:transparent;box-shadow:none}
+  .modes span{transition:color 180ms ease}
+  @media(prefers-reduced-motion:reduce){.modes::before,.modes span{transition:none}}
+  h1#title{white-space:nowrap;font-size:clamp(22px,5.7vw,60px);letter-spacing:-1px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+  h1#title{display:flex;align-items:center;justify-content:center;gap:12px}h1#title img{width:48px;height:48px;flex:none}@media(max-width:600px){h1#title{font-size:clamp(18px,5vw,30px);gap:8px}h1#title img{width:32px;height:32px}}
+  .place{display:flex;align-items:center;gap:7px;color:#8b3d24;font-size:14px;font-weight:650;margin:12px 0 14px}.place svg{flex:none}
+</style>
