@@ -1,9 +1,12 @@
-/** Shuffle without replacement; half day uses the half-day collection. */
+/** Shuffle without replacement within the selected duration and categories. */
 export function createPicker(items, random = Math.random) {
   const seen = new Set();
   let last;
-  return (mode) => {
-    const eligible = items.filter(item => mode === 'full' ? !item.halfDay : item.halfDay);
+  return (mode, categories = []) => {
+    const selected = Array.isArray(categories) ? categories : categories ? [categories] : [];
+    const eligible = items.filter(item =>
+      (mode === 'full' ? !item.halfDay : item.halfDay) &&
+      (!selected.length || selected.includes(item.category)));
     if (!eligible.length) return null;
     let pool = eligible.filter(item => !seen.has(item.id));
     if (!pool.length) {

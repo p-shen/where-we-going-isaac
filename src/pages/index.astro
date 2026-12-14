@@ -1,4 +1,6 @@
 ---
+import adventures from '../data/adventures.json';
+const categories = [...new Set(adventures.map(item => item.category))].sort();
 ---
 <!doctype html>
 <html lang="en">
@@ -18,18 +20,24 @@
       
     </section>
     <section class="picker" aria-label="Choose an outing">
-      <fieldset><legend class="sr-only">Choose half day or full day</legend><div class="modes" style="--selected: 0">
+      <fieldset id="duration-choices"><legend class="sr-only">Choose half day or full day</legend><div class="modes" style="--selected: 0">
         <label><input type="radio" name="mode" value="half" checked /><span>Half day</span></label>
         <label><input type="radio" name="mode" value="full" /><span>Full day</span></label>
       </div></fieldset>
-      <p id="range" hidden></p>
+      <p id="range" role="status" hidden></p>
       <div id="result" aria-live="polite" aria-atomic="true">
         <div class="empty">
           <svg viewBox="0 0 300 170" aria-hidden="true"><circle cx="222" cy="40" r="26" fill="#f4bd4e"/><path d="M20 148 Q60 30 145 138 Q220 55 280 148" fill="#c9d8b5"/><path d="M20 148 Q100 100 280 148" fill="#8cae8b"/><path d="M140 151 Q180 113 150 105 Q115 95 169 75" fill="none" stroke="#fbf5e9" stroke-width="12" stroke-linecap="round"/><path d="M76 110 V63 M59 84 L76 58 L93 84Z" fill="#346353" stroke="#346353" stroke-width="5" stroke-linejoin="round"/><path d="M226 124 V88 M211 108 L226 83 L241 108Z" fill="#346353" stroke="#346353" stroke-width="5" stroke-linejoin="round"/></svg>
-          <h2>Where to today?</h2><p>We’ll pick. You pack the snacks.</p>
+          <h2>Where to today?</h2>
+          <p id="category-help">Choose as many categories as you like.</p>
+          <fieldset id="category-choices" class="category-choices">
+            <legend class="sr-only">Categories</legend>
+            <label><input type="checkbox" name="category-choice" value="" checked /><span><i class="choice-mark" aria-hidden="true">✓</i>Any category</span></label>
+            {categories.map(category => <label><input type="checkbox" name="category-choice" value={category} /><span><i class="choice-mark" aria-hidden="true">✓</i>{category}</span></label>)}
+          </fieldset>
         </div>
         <article id="destination" hidden>
-          <div class="card-top"><span id="category"></span><span id="distance"></span></div>
+          <div class="card-top"><div class="category-meta"><span id="category"></span><button id="edit-preferences" class="edit-preferences" type="button" aria-label="Edit preferences" title="Edit preferences"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5 4 4M4 20l4-1 12-12a2.8 2.8 0 0 0-4-4L4 15Z"/></svg></button></div><span id="distance"></span></div>
           <p class="eyebrow">TODAY’S PICK</p>
           <h2 id="name"></h2><p class="place"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="city"></span></p><p id="description"></p>
           <div class="notes"><h3>For little ones</h3><p id="toddler"></p><h3>Before you go</h3><p id="prep"></p></div>
@@ -48,19 +56,42 @@
     const pick = createPicker(adventures);
     const el = (id: string) => document.getElementById(id)!;
     let mode = 'half';
+    const categoryInputs = [...document.querySelectorAll<HTMLInputElement>('input[name="category-choice"]')];
+    const selectedCategories = () => categoryInputs.filter(input => input.checked && input.value).map(input => input.value);
     document.querySelectorAll<HTMLInputElement>('input[name="mode"]').forEach(input => input.addEventListener('change', () => {
       mode = input.value;
       (document.querySelector('.modes') as HTMLElement).style.setProperty('--selected', String(['half', 'full'].indexOf(mode)));
       el('range').hidden = true;
+    }));
+    categoryInputs.forEach(input => input.addEventListener('change', () => {
+      if (!input.value) categoryInputs.forEach(choice => choice.checked = !choice.value);
+      const selected = selectedCategories();
+      categoryInputs[0].checked = selected.length === 0;
+      el('range').hidden = true;
+    }));
+    function showPreferences() {
+      el('duration-choices').hidden = false;
       el('destination').hidden = true;
       el('map').hidden = true;
-      el('spin').classList.remove('secondary');
+      el('range').hidden = true;
       (document.querySelector('.empty') as HTMLElement).hidden = false;
+      el('spin').classList.remove('secondary');
       el('spin').textContent = 'Pick a place ↗';
-    }));
-    el('spin').addEventListener('click', () => {
-      const item = pick(mode);
-      if (!item) { el('range').hidden = false; el('range').textContent = 'No adventures available yet.'; return; }
+    }
+    el('edit-preferences').addEventListener('click', () => {
+      showPreferences();
+      document.querySelector<HTMLInputElement>('input[name="mode"]:checked')?.focus();
+    });
+    function showPick() {
+      const item = pick(mode, selectedCategories());
+      if (!item) {
+        showPreferences();
+        el('range').hidden = false;
+        el('range').textContent = 'No outings for this combination yet. Try another category or day length.';
+        return;
+      }
+      el('duration-choices').hidden = true;
+      el('range').hidden = true;
       for (const key of ['name','city','category','description','toddler','prep']) el(key).textContent = item[key];
       el('distance').textContent = item.halfDay ? 'HALF-DAY FRIENDLY' : 'MAKE A DAY OF IT';
       (el('map') as HTMLAnchorElement).href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.map)}`;
@@ -70,7 +101,8 @@
       el('map').hidden = false;
       el('spin').classList.add('secondary');
       el('spin').textContent = 'Another idea';
-    });
+    }
+    el('spin').addEventListener('click', showPick);
   </script>
 </body>
 </html>
@@ -90,4 +122,16 @@
   .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
   h1#title{display:flex;align-items:center;justify-content:center;gap:12px}h1#title img{width:48px;height:48px;flex:none}@media(max-width:600px){h1#title{font-size:clamp(18px,5vw,30px);gap:8px}h1#title img{width:32px;height:32px}}
   .place{display:flex;align-items:center;gap:7px;color:#8b3d24;font-size:14px;font-weight:650;margin:12px 0 14px}.place svg{flex:none}
+  .category-meta{display:flex;align-items:center;gap:4px;min-width:0}
+  .edit-preferences{position:static;flex:none;align-items:center;width:44px;min-height:44px;margin:0;padding:12px;border-radius:50%;background:transparent;color:#304e40;box-shadow:none}
+  .edit-preferences:hover{background:#e6eddc}
+  .category-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:22px}
+  .category-choices label{position:relative;display:flex;cursor:pointer}
+  .category-choices input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+  .category-choices span{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:48px;padding:10px 8px;border:1px solid #c8cebd;border-radius:12px;font-size:13px;line-height:1.3;text-align:center}
+  .choice-mark{display:none;flex:none;font-style:normal}
+  .category-choices input:checked+span .choice-mark{display:block}
+  .category-choices input:checked+span{background:#304e40;border-color:#304e40;color:#fffdf7;font-weight:650}
+  .category-choices input:focus-visible+span{outline:3px solid #b04726;outline-offset:2px}
+  .category-choices label:hover span{border-color:#304e40}
 </style>

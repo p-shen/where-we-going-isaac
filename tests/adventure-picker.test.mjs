@@ -23,6 +23,48 @@ test('empty and singleton pools are safe',()=>{
  assert.equal(pick('half').id,'a'); assert.equal(pick('half').id,'a');
 });
 
+const categorized = [
+ {id:'park-a',halfDay:true,category:'Parks & playgrounds'},
+ {id:'park-b',halfDay:true,category:'Parks & playgrounds'},
+ {id:'park-full',halfDay:false,category:'Parks & playgrounds'},
+ {id:'museum',halfDay:true,category:'Museums & aquariums'},
+];
+test('category and duration both restrict picks, including empty and singleton matches',()=>{
+ const pick=createPicker(categorized,()=>0);
+ assert.equal(pick('half','Museums & aquariums').id,'museum');
+ assert.equal(pick('full','Museums & aquariums'),null);
+ assert.equal(pick('half','Unknown category'),null);
+ assert.equal(pick('full','Parks & playgrounds').id,'park-full');
+ assert.equal(pick('full','Parks & playgrounds').id,'park-full');
+});
+test('category switches retain seen outings and exhaust matching outings before repeating',()=>{
+ const pick=createPicker(categorized,()=>0);
+ assert.equal(pick('half','Parks & playgrounds').id,'park-a');
+ assert.equal(pick('half','Museums & aquariums').id,'museum');
+ assert.equal(pick('half','Parks & playgrounds').id,'park-b');
+ assert.equal(pick('half','Parks & playgrounds').id,'park-a');
+ assert.equal(pick('half').id,'park-b');
+ assert.equal(pick('half').id,'park-a');
+});
+test('any category includes the entire selected duration without repeats',()=>{
+ const pick=createPicker(categorized,()=>0);
+ assert.deepEqual(new Set(Array.from({length:3},()=>pick('half','').id)),new Set(['park-a','park-b','museum']));
+ assert.equal(pick('full','').id,'park-full');
+});
+test('multiple categories form one pool and exclude unselected categories and other durations',()=>{
+ const pick=createPicker([...categorized,{id:'coast',halfDay:true,category:'Beaches & coast'}],()=>0);
+ const selection=['Parks & playgrounds','Museums & aquariums'];
+ assert.deepEqual(new Set(Array.from({length:3},()=>pick('half',selection).id)),new Set(['park-a','park-b','museum']));
+ assert.equal(pick('full',selection).id,'park-full');
+ assert.equal(pick('full',['Museums & aquariums']),null);
+});
+test('an empty selection allows any category and changing selections retains seen outings',()=>{
+ const pick=createPicker(categorized,()=>0);
+ assert.equal(pick('half',['Parks & playgrounds']).id,'park-a');
+ assert.equal(pick('half',['Parks & playgrounds','Museums & aquariums']).id,'park-b');
+ assert.equal(pick('half',[]).id,'museum');
+});
+
 import { readFileSync } from 'node:fs';
 test('collection has 100 distinct sourced entries and both outing lengths',()=>{
  const data=JSON.parse(readFileSync(new URL('../src/data/adventures.json',import.meta.url),'utf8'));

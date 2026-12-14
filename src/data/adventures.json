@@ -2,7 +2,7 @@
   {
     "id": "great-park",
     "name": "Great Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playground time with room to wander.",
     "toddler": "Pick the smaller play elements together.",
     "prep": "Carousel has its own schedule; check before promising a ride.",
@@ -14,7 +14,7 @@
   {
     "id": "bill-barber",
     "name": "Bill Barber Memorial Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A simple local park outing.",
     "toddler": "Keep the visit flexible around little legs.",
     "prep": "Bring water and a snack.",
@@ -26,7 +26,7 @@
   {
     "id": "heritage",
     "name": "Heritage Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Make a little outing of play and a picnic.",
     "toddler": "Choose equipment that suits your child.",
     "prep": "Check splash-pad availability if water play is the plan.",
@@ -38,7 +38,7 @@
   {
     "id": "northwood",
     "name": "Northwood Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A castle-themed playground adventure.",
     "toddler": "Explore the smaller play features first.",
     "prep": "Pack water and sun protection.",
@@ -50,7 +50,7 @@
   {
     "id": "sweet-shade",
     "name": "Sweet Shade Universal Playground",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Space-themed play with adaptive swings and a sensory garden.",
     "toddler": "Inclusive features give you several ways to play together.",
     "prep": "Bring snacks and choose equipment for your child’s ability.",
@@ -62,7 +62,7 @@
   {
     "id": "adventure-playground",
     "name": "Adventure Playground",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Big building blocks, sand and natural play.",
     "toddler": "Stay close for climbing and hands-on exploration.",
     "prep": "Expect sandy clothes; check the playground’s own opening hours.",
@@ -74,7 +74,7 @@
   {
     "id": "cherry",
     "name": "Cherry Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A colorful inclusive playground in Lake Forest.",
     "toddler": "Explore at your child’s pace.",
     "prep": "Restroom availability was not confirmed; plan ahead.",
@@ -86,7 +86,7 @@
   {
     "id": "lake-forest-sports",
     "name": "Lake Forest Sports Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Play areas and a walk around a big sports park.",
     "toddler": "Stick to the smaller play features.",
     "prep": "Sports events can make this a busier outing.",
@@ -98,7 +98,7 @@
   {
     "id": "pioneer",
     "name": "Pioneer Road Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds, a walking trail and picnic space.",
     "toddler": "Two age-designated playgrounds help you choose a fit.",
     "prep": "Splash pad is seasonal; bring dry clothes when it is running.",
@@ -110,7 +110,7 @@
   {
     "id": "lions",
     "name": "Lions Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "An airplane-themed playground adventure.",
     "toddler": "Choose the smaller features rather than every climb.",
     "prep": "Pack a snack for the picnic area.",
@@ -122,7 +122,7 @@
   {
     "id": "pavion",
     "name": "Pavion Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Play and a short walk in Mission Viejo.",
     "toddler": "The city lists a dedicated ages 2–5 playground.",
     "prep": "Choose the younger play area.",
@@ -134,7 +134,7 @@
   {
     "id": "marina",
     "name": "Marina Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Nautical playground fun beside Newport Bay.",
     "toddler": "Stay close around the nearby water.",
     "prep": "Budget for paid parking and bring sun protection.",
@@ -146,7 +146,7 @@
   {
     "id": "crown-valley",
     "name": "Crown Valley Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds and room to explore in Laguna Niguel.",
     "toddler": "Make the playground the plan; water play is a seasonal bonus.",
     "prep": "Check splash-pad dates. The pool has a separate schedule.",
@@ -158,7 +158,7 @@
   {
     "id": "pretend-city",
     "name": "Pretend City",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "A child-sized city for pretend play.",
     "toddler": "Look for Baby Steps sessions for babies up to 18 months.",
     "prep": "Check tickets and the calendar. Baby Steps runs on selected dates.",
@@ -170,7 +170,7 @@
   {
     "id": "playhub",
     "name": "PlayHub",
-    "category": "indoor",
+    "category": "Indoor play",
     "description": "Indoor play in Mission Viejo.",
     "toddler": "Explore together and choose age-appropriate features.",
     "prep": "Bring the venue’s required grip socks. Check open-play hours.",
@@ -182,7 +182,7 @@
   {
     "id": "we-play-loud",
     "name": "We Play Loud",
-    "category": "indoor",
+    "category": "Indoor play",
     "description": "An indoor playground for an energetic outing.",
     "toddler": "Check the venue’s age and height rules before visiting.",
     "prep": "Private events can change open-play hours.",
@@ -194,7 +194,7 @@
   {
     "id": "candeeland",
     "name": "Candeeland Kids",
-    "category": "indoor",
+    "category": "Indoor play",
     "description": "Indoor play at MainPlace Mall.",
     "toddler": "The mall lists a toddler-only Little Land area.",
     "prep": "Check current admission and tenant hours.",
@@ -206,7 +206,7 @@
   {
     "id": "little-elephants",
     "name": "Little Elephants Kids Place",
-    "category": "indoor",
+    "category": "Indoor play",
     "description": "Open play in Brea.",
     "toddler": "The venue offers infant and child admission.",
     "prep": "Grip socks required; check the open-play schedule first.",
@@ -218,7 +218,7 @@
   {
     "id": "playpie-laguna",
     "name": "PlayPie Laguna Hills",
-    "category": "indoor",
+    "category": "Indoor play",
     "description": "Soft play and pretend-play exploration.",
     "toddler": "Choose features for your child’s size and confidence.",
     "prep": "Check admission and holiday hours.",
@@ -230,7 +230,7 @@
   {
     "id": "tanaka",
     "name": "Tanaka Farms",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A farm outing with a barnyard and seasonal activities.",
     "toddler": "Keep the plan short and leave time for animal watching.",
     "prep": "Check the current event and ticket requirements; pumpkin activities are seasonal.",
@@ -242,7 +242,7 @@
   {
     "id": "discovery-cube",
     "name": "Discovery Cube Orange County",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "Hands-on science exploration in Santa Ana.",
     "toddler": "Some exhibits suit older kids; follow your toddler’s curiosity.",
     "prep": "Choose the Orange County campus and check tickets.",
@@ -254,7 +254,7 @@
   {
     "id": "irvine-regional",
     "name": "Irvine Regional Park & OC Zoo",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A picnic among the trees, with a small zoo or train ride as an optional stop.",
     "toddler": "Choose one or two stops instead of doing everything.",
     "prep": "In Orange. Parking, zoo and train cost extra. Check their separate hours.",
@@ -266,7 +266,7 @@
   {
     "id": "aquarium",
     "name": "Aquarium of the Pacific",
-    "category": "animals",
+    "category": "Museums & aquariums",
     "description": "Sea life galleries in Long Beach.",
     "toddler": "A good animal-watching outing with breaks as needed.",
     "prep": "Check ticket and reservation requirements before the drive.",
@@ -278,7 +278,7 @@
   {
     "id": "mason",
     "name": "Mason Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A lake, picnic space and toddler play areas in Irvine.",
     "toddler": "The park lists three toddler areas.",
     "prep": "Paid parking; stay close around the lake.",
@@ -290,7 +290,7 @@
   {
     "id": "turtle-rock",
     "name": "Turtle Rock Community Park & Nature Center",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds plus a short nature walk when the center is open.",
     "toddler": "Try a little of each and follow your child’s pace.",
     "prep": "Nature center has separate hours and weather closures; check before going.",
@@ -302,7 +302,7 @@
   {
     "id": "san-diego-zoo",
     "name": "San Diego Zoo",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A big animal-watching adventure in Balboa Park.",
     "toddler": "See a few animals, take breaks and leave time for a nap.",
     "prep": "Allow a full day and a long drive. Check tickets and hours.",
@@ -314,7 +314,7 @@
   {
     "id": "legoland",
     "name": "LEGOLAND California",
-    "category": "theme park",
+    "category": "Theme parks",
     "description": "A colorful full-day adventure in Carlsbad.",
     "toddler": "Enjoy a stroll and a few activities. Many rides are for older kids.",
     "prep": "Check tickets and ride height limits before going.",
@@ -326,7 +326,7 @@
   {
     "id": "enc",
     "name": "Environmental Nature Center",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A gentle nature wander in Newport Beach.",
     "toddler": "Look for birds and plants together; a short visit is plenty.",
     "prep": "Public visits are on weekends. Weekdays need membership or a booked program. Butterflies are seasonal.",
@@ -338,7 +338,7 @@
   {
     "id": "san-joaquin-marsh",
     "name": "San Joaquin Marsh",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A quiet birdwatching walk close to home.",
     "toddler": "Try a short out-and-back walk and pause to watch the birds.",
     "prep": "Free entry. Stay on trails and close by the ponds. Follow posted detours.",
@@ -350,7 +350,7 @@
   {
     "id": "muth-center",
     "name": "Peter & Mary Muth Interpretive Center",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "Nature exhibits and a little Back Bay exploration.",
     "toddler": "Try a short walk and follow their curiosity.",
     "prep": "Check interpretive-center hours separately from outdoor trail access.",
@@ -362,7 +362,7 @@
   {
     "id": "south-coast-plaza",
     "name": "South Coast Plaza",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A mall wander with window-shopping and an optional carousel stop.",
     "toddler": "Watch the carousel or check the rules for a ride.",
     "prep": "Santa, the holiday train and reindeer carousel are seasonal. Check dates, tickets and ride rules.",
@@ -374,7 +374,7 @@
   {
     "id": "irvine-spectrum",
     "name": "Irvine Spectrum Center",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "An outdoor stroll, a snack stop and a look at the carousel.",
     "toddler": "Watch the rides, or try one if your child is ready.",
     "prep": "Check carousel hours and ride rules. Bring a hat for the outdoor walk.",
@@ -386,7 +386,7 @@
   {
     "id": "fashion-island",
     "name": "Fashion Island",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "An outdoor shopping-center wander with a stop to watch the koi.",
     "toddler": "Point out the colorful fish and take breaks at your own pace.",
     "prep": "Stay close by the koi pond. Check the calendar for holiday events.",
@@ -398,7 +398,7 @@
   {
     "id": "shops-mission-viejo",
     "name": "The Shops at Mission Viejo",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A simple mall walk with time for a snack and window-shopping.",
     "toddler": "An easy outing to keep short around naps.",
     "prep": "Check mall hours. Santa visits are seasonal and may need booking.",
@@ -410,7 +410,7 @@
   {
     "id": "woodbridge-village",
     "name": "Woodbridge Village Center",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A nearby snack stop and a wander with lake views.",
     "toddler": "A short wander and a snack can be enough.",
     "prep": "Stick to public shopping areas. Nearby recreation facilities may be private.",
@@ -422,7 +422,7 @@
   {
     "id": "soco-oc-mix",
     "name": "SOCO & The OC Mix",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A relaxed browse with coffee for the grown-ups and a snack stop.",
     "toddler": "A low-key change of scenery without committing to a big attraction.",
     "prep": "Check individual shop hours and the calendar for markets or special events.",
@@ -434,7 +434,7 @@
   {
     "id": "dana-point-harbor",
     "name": "Dana Point Harbor",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A longer outing to watch boats and explore waterfront shops.",
     "toddler": "Choose a short waterfront wander with breaks rather than a long route.",
     "prep": "Stay close by the water. Check parking and access before going.",
@@ -446,7 +446,7 @@
   {
     "id": "river-street",
     "name": "River Street Marketplace",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A relaxed wander with shops and a food stop.",
     "toddler": "Keep it simple: a short stroll and a snack.",
     "prep": "In San Juan Capistrano, not San Clemente. Check shop hours.",
@@ -458,7 +458,7 @@
   {
     "id": "san-clemente-pier",
     "name": "San Clemente Pier & Beach Trail",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Watch the waves from the pier and take a short coastal walk.",
     "toddler": "Try the Linda Lane-to-Pier stretch rather than the whole trail.",
     "prep": "Check closures. Use marked rail crossings and stay close by the pier railings.",
@@ -470,7 +470,7 @@
   {
     "id": "san-clemente-outlets",
     "name": "Outlets at San Clemente",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "Window-shopping, a snack and a change of scenery.",
     "toddler": "An easy outing to shorten around naps.",
     "prep": "Check store hours and the calendar for seasonal events.",
@@ -482,7 +482,7 @@
   {
     "id": "salt-creek",
     "name": "Salt Creek Beach Park",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Ocean views and a picnic above the beach.",
     "toddler": "Make the grassy bluff your main stop; beach time is optional.",
     "prep": "Beach access involves a hill. Check parking and current access before going.",
@@ -494,7 +494,7 @@
   {
     "id": "strand-vista",
     "name": "Strand Vista Park & Strand Beach",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "A coastal look-around with an optional beach stop.",
     "toddler": "Start at the overlook and keep the outing short.",
     "prep": "Beach routes can involve stairs. Check access and funicular operation before bringing a stroller down.",
@@ -506,7 +506,7 @@
   {
     "id": "baby-beach",
     "name": "Baby Beach",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Sand play and a picnic beside Dana Point Harbor.",
     "toddler": "Bring a bucket and enjoy the sand together.",
     "prep": "This is a harbor beach, not a pool. Check water-quality notices before water play and stay within arm’s reach.",
@@ -518,7 +518,7 @@
   {
     "id": "doheny",
     "name": "Doheny State Beach",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "A picnic on the lawn and a little beach exploring.",
     "toddler": "Start with a blanket break and watch the waves.",
     "prep": "Check parking fees and current closures. Keep little ones away from breaking waves.",
@@ -530,7 +530,7 @@
   {
     "id": "mission-sjc",
     "name": "Mission San Juan Capistrano",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "Wander the gardens and look for koi.",
     "toddler": "Follow their curiosity through a short garden visit.",
     "prep": "Check admission and the calendar. Stay close beside ponds.",
@@ -542,7 +542,7 @@
   {
     "id": "heritage-hill",
     "name": "Heritage Hill Historical Park",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A short wander among historic buildings in Lake Forest.",
     "toddler": "For babies, enjoy the outdoor sights from a carrier or stroller.",
     "prep": "Check park hours; building tours run on selected days.",
@@ -554,7 +554,7 @@
   {
     "id": "laguna-niguel-regional",
     "name": "Laguna Niguel Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A lakeside walk and a picnic in a large park.",
     "toddler": "Choose a short stretch and pause to watch the birds.",
     "prep": "Budget for parking and stay close beside the lake.",
@@ -566,7 +566,7 @@
   {
     "id": "aliso-wood-center",
     "name": "Aliso & Wood Canyons Visitor Center",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "Wildlife displays and a little nature exploring.",
     "toddler": "Look at the animal displays together; a short visit is enough.",
     "prep": "Check center hours and nearby trail closures before going.",
@@ -578,7 +578,7 @@
   {
     "id": "bluebird-park",
     "name": "Bluebird Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop in Laguna Beach.",
     "toddler": "Choose the smaller features together, with breaks for little legs.",
     "prep": "Bring water and check the equipment age signs. Restrooms are listed.",
@@ -590,7 +590,7 @@
   {
     "id": "alta-laguna-park",
     "name": "Alta Laguna Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop in Laguna Beach.",
     "toddler": "Choose the smaller features together, with breaks for little legs.",
     "prep": "Bring water and check the equipment age signs. Restrooms are listed.",
@@ -602,7 +602,7 @@
   {
     "id": "lang-park",
     "name": "Lang Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop in Laguna Beach.",
     "toddler": "Choose the smaller features together, with breaks for little legs.",
     "prep": "Bring water and check the equipment age signs. Restrooms are listed.",
@@ -614,7 +614,7 @@
   {
     "id": "main-beach-laguna",
     "name": "Main Beach Park",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Playground time beside the beach in central Laguna.",
     "toddler": "Enjoy a short play stop and watch the waves together.",
     "prep": "Bring sun protection; keep little ones close near water and roads.",
@@ -626,7 +626,7 @@
   {
     "id": "heisler-park",
     "name": "Heisler Park",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "A bluff-top walk with ocean views and a picnic stop.",
     "toddler": "Keep to the upper paths for a short look at the coast.",
     "prep": "Stay close at overlooks; beach routes can involve stairs.",
@@ -638,7 +638,7 @@
   {
     "id": "creekside-dana",
     "name": "Creekside Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Several play areas and a little walk in Dana Point.",
     "toddler": "Pick a few smaller play features rather than every climb.",
     "prep": "Bring a snack; keep play separate from the dog run.",
@@ -650,7 +650,7 @@
   {
     "id": "ocean-institute",
     "name": "Ocean Institute",
-    "category": "animals",
+    "category": "Museums & aquariums",
     "description": "Aquariums and ocean exhibits in Dana Point.",
     "toddler": "Watch fish together and follow staff guidance at touch tanks.",
     "prep": "General admission is on weekends and selected holidays; check tickets.",
@@ -662,7 +662,7 @@
   {
     "id": "pacific-marine-mammal",
     "name": "Pacific Marine Mammal Center",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A short visit to a marine mammal rescue center.",
     "toddler": "Watch quietly from the visitor area; animals in care vary.",
     "prep": "Admission is free; reservations are encouraged and parking is limited.",
@@ -674,7 +674,7 @@
   {
     "id": "casa-romantica",
     "name": "Casa Romantica Cultural Center & Gardens",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "Gardens and a historic house in San Clemente.",
     "toddler": "Make it a short look at plants, colors and garden views.",
     "prep": "Check admission, current public hours and any garden access notices.",
@@ -686,7 +686,7 @@
   {
     "id": "oso-creek",
     "name": "Oso Creek Trail",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A short nature walk from the Character Garden trailhead.",
     "toddler": "Turn around whenever little legs have had enough.",
     "prep": "The full trail network is much longer; stay close beside the creek.",
@@ -698,7 +698,7 @@
   {
     "id": "florence-joyner",
     "name": "Florence Joyner Olympiad Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds, picnic tables and a walking trail.",
     "toddler": "The city lists an ages 2–5 area; younger babies can enjoy a blanket break.",
     "prep": "Choose equipment for your child’s ability and bring a snack.",
@@ -710,7 +710,7 @@
   {
     "id": "prehistoric-playground",
     "name": "Laguna Hills Prehistoric Playground",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Fossil shapes and prehistoric animals to spot at the playground.",
     "toddler": "Look for animal pictures together; skip climbs that feel too big.",
     "prep": "Bring a change of clothes for sandy play.",
@@ -722,7 +722,7 @@
   {
     "id": "sea-canyon",
     "name": "Sea Canyon Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playground time and a picnic under the trees.",
     "toddler": "Mix a little play with a blanket break.",
     "prep": "Restrooms are listed; keep play separate from the dog run.",
@@ -734,7 +734,7 @@
   {
     "id": "pines-park",
     "name": "Pines Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Ocean views, a playground and a picnic beneath pine trees.",
     "toddler": "Enjoy a short play stop and point out the ocean together.",
     "prep": "Stay close at the bluff; plan a restroom stop before visiting.",
@@ -746,7 +746,7 @@
   {
     "id": "chapparosa",
     "name": "Chapparosa Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A tot lot and picnic stop in Laguna Niguel.",
     "toddler": "Start at the smaller play area and follow your child’s pace.",
     "prep": "Check playground access before going; bring shoes for wood chips.",
@@ -758,7 +758,7 @@
   {
     "id": "oneill-regional",
     "name": "O’Neill Regional Park",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A picnic among the trees with optional playground time.",
     "toddler": "Keep the walk short and leave room for a blanket break.",
     "prep": "Check parking fees and weather-related closures; no hike is needed.",
@@ -770,7 +770,7 @@
   {
     "id": "serrano-creek",
     "name": "Serrano Creek Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A simple picnic outing in Lake Forest.",
     "toddler": "Bring a blanket and enjoy a little outdoor time together.",
     "prep": "Restrooms are listed; stay close beside the creek.",
@@ -782,7 +782,7 @@
   {
     "id": "yorba-regional",
     "name": "Yorba Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Lakes, playgrounds and a picnic in Anaheim.",
     "toddler": "Choose one playground and a short walk.",
     "prep": "Paid parking; stay close beside the lakes.",
@@ -794,7 +794,7 @@
   {
     "id": "craig-regional",
     "name": "Craig Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A leafy walk, a lake and three tot lots.",
     "toddler": "Try a little play and a blanket break.",
     "prep": "Paid parking; expect some rolling hills.",
@@ -806,7 +806,7 @@
   {
     "id": "clark-regional",
     "name": "Ralph B. Clark Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds and picnic space beside the Coyote Hills.",
     "toddler": "Keep the visit to a short walk and gentle play.",
     "prep": "Paid parking. Check the interpretive center separately; it has closure notices.",
@@ -818,7 +818,7 @@
   {
     "id": "carbon-canyon",
     "name": "Carbon Canyon Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds, a lake and room for a picnic in Brea.",
     "toddler": "Make playground time the main plan.",
     "prep": "Paid parking; the redwood grove requires a separate trail walk.",
@@ -830,7 +830,7 @@
   {
     "id": "mile-square",
     "name": "Mile Square Regional Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop and picnic in Fountain Valley.",
     "toddler": "Pick a small part of the park to explore.",
     "prep": "Check parking fees and stay close beside the lakes.",
@@ -842,7 +842,7 @@
   {
     "id": "santa-ana-zoo",
     "name": "Santa Ana Zoo",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A short animal-watching adventure in Santa Ana.",
     "toddler": "See a few animals, then take a break.",
     "prep": "Check admission and ride hours separately.",
@@ -854,7 +854,7 @@
   {
     "id": "fullerton-arboretum",
     "name": "Fullerton Arboretum",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "Wander among plants and trees from around the world.",
     "toddler": "Point out leaves and pause to watch wildlife.",
     "prep": "Bring drinking water. No picnics; check parking fees and holiday closures.",
@@ -866,7 +866,7 @@
   {
     "id": "shipley-nature",
     "name": "Shipley Nature Center",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A short nature walk among native plants.",
     "toddler": "Look and listen for birds together.",
     "prep": "Check limited opening days and weather closures.",
@@ -878,7 +878,7 @@
   {
     "id": "huntington-central",
     "name": "Huntington Central Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Walking paths, playgrounds and room for a picnic.",
     "toddler": "A short stroll can be the whole outing.",
     "prep": "Choose an east or west entrance before leaving; stay close near lakes.",
@@ -890,7 +890,7 @@
   {
     "id": "centennial-farm",
     "name": "Centennial Farm",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "Watch farm animals and explore growing crops.",
     "toddler": "Name the animals together from outside their pens.",
     "prep": "Check public hours; fair dates and major events change access.",
@@ -902,7 +902,7 @@
   {
     "id": "bowers-museum",
     "name": "Bowers Museum",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "A quiet look around art and cultural exhibits.",
     "toddler": "Keep it short and enjoy looking together.",
     "prep": "Check admission and exhibitions. This is a looking outing, not a play space.",
@@ -914,7 +914,7 @@
   {
     "id": "pearson-park",
     "name": "Pearson Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop and picnic in central Anaheim.",
     "toddler": "Choose play features that fit your child.",
     "prep": "Pack water and a snack; the pool has separate access.",
@@ -926,7 +926,7 @@
   {
     "id": "hart-park",
     "name": "Hart Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A little play, a walk and a picnic in Orange.",
     "toddler": "Let little walkers explore at their own pace.",
     "prep": "Check park notices before making the playground your main plan.",
@@ -938,7 +938,7 @@
   {
     "id": "tewinkle",
     "name": "TeWinkle Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playground time with a lake and waterfalls to see.",
     "toddler": "Enjoy the water views from a safe distance.",
     "prep": "Stay close beside the lake and bring a picnic snack.",
@@ -950,7 +950,7 @@
   {
     "id": "eisenhower-seal",
     "name": "Eisenhower Park, Seal Beach",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Ocean views and a small tot-lot stop.",
     "toddler": "A short play break can be enough.",
     "prep": "Bring a layer for sea breezes and check nearby parking.",
@@ -962,7 +962,7 @@
   {
     "id": "huntington-pier",
     "name": "Huntington Beach Pier",
-    "category": "coast",
+    "category": "Beaches & coast",
     "description": "Watch the waves on a short pier stroll.",
     "toddler": "Point out surfers and turn back whenever they tire.",
     "prep": "Budget for parking and stay close by the railings.",
@@ -974,7 +974,7 @@
   {
     "id": "oak-canyon",
     "name": "Oak Canyon Nature Center",
-    "category": "nature",
+    "category": "Hiking & nature",
     "description": "A little woodland walk in Anaheim Hills.",
     "toddler": "Use a carrier for a short trail outing.",
     "prep": "Check center hours. Stay on trails; no stream play.",
@@ -986,7 +986,7 @@
   {
     "id": "tri-city",
     "name": "Tri-City Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Lake views, play areas and a picnic in Placentia.",
     "toddler": "Try a small part of the park before nap time.",
     "prep": "Stay close by the lake and watch for bikes.",
@@ -998,7 +998,7 @@
   {
     "id": "wildcatters",
     "name": "Wildcatters Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playground time and a short walk in Brea.",
     "toddler": "Pick features suited to your child’s size.",
     "prep": "Use the regular park entrance; the dog park is a separate area.",
@@ -1010,7 +1010,7 @@
   {
     "id": "lagos-de-moreno",
     "name": "Lagos de Moreno Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A small playground and lawn stop in Brea.",
     "toddler": "Keep the plan simple with gentle play or a blanket break.",
     "prep": "Bring water and plan a restroom stop beforehand.",
@@ -1022,7 +1022,7 @@
   {
     "id": "los-olivos",
     "name": "Los Olivos Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A musical-themed playground and space for a picnic.",
     "toddler": "Explore the lower play features together.",
     "prep": "Pack a blanket for a break with your baby.",
@@ -1034,7 +1034,7 @@
   {
     "id": "portola-springs",
     "name": "Portola Springs Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A nature-themed playground and a native garden.",
     "toddler": "Try a little play, then look at plants together.",
     "prep": "Bring water and sun protection.",
@@ -1046,7 +1046,7 @@
   {
     "id": "cypress-community",
     "name": "Cypress Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Play areas and a picnic stop in Irvine.",
     "toddler": "Keep the visit short and choose suitable play features.",
     "prep": "Bring snacks and a blanket for your baby.",
@@ -1058,7 +1058,7 @@
   {
     "id": "deerfield",
     "name": "Deerfield Community Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A neighborhood outing with two play areas.",
     "toddler": "Explore together or enjoy a blanket break.",
     "prep": "Keep away from active disc-golf play.",
@@ -1070,7 +1070,7 @@
   {
     "id": "cedar-grove",
     "name": "Cedar Grove Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playground time with a little nature walk.",
     "toddler": "A short stroll and a snack can be enough.",
     "prep": "Bring a carrier if you want to explore beyond the playground.",
@@ -1082,7 +1082,7 @@
   {
     "id": "citrus-ranch",
     "name": "Citrus Ranch Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground, walking paths and a lemon-tree orchard.",
     "toddler": "Look at the trees and enjoy a short play stop.",
     "prep": "The hilltop gazebo is uphill; you can skip that part.",
@@ -1094,7 +1094,7 @@
   {
     "id": "veterans-tustin",
     "name": "Veterans Sports Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Playgrounds and room for a family stroll.",
     "toddler": "Choose smaller play features and take breaks.",
     "prep": "Check water-play availability before packing for a splash.",
@@ -1106,7 +1106,7 @@
   {
     "id": "newport-civic",
     "name": "Newport Beach Civic Center Park",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "An outdoor sculpture walk with big shapes to spot.",
     "toddler": "Point out colors and shapes on a short wander.",
     "prep": "Treat sculptures as art; follow signs about touching or climbing.",
@@ -1118,7 +1118,7 @@
   {
     "id": "sherman-gardens",
     "name": "Sherman Library & Gardens",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "A small garden wander among flowers and unusual plants.",
     "toddler": "Look at colors and leaves together at your own pace.",
     "prep": "Check admission and construction updates; some areas may be closed.",
@@ -1130,7 +1130,7 @@
   {
     "id": "balboa-ferry",
     "name": "Balboa Island Ferry",
-    "category": "stroll",
+    "category": "Shopping & strolls",
     "description": "A short ferry crossing with boats to watch.",
     "toddler": "Enjoy the view together as a walk-on passenger.",
     "prep": "Check fares and stroller guidance; stay close on the dock and boat.",
@@ -1142,7 +1142,7 @@
   {
     "id": "grant-howald",
     "name": "Grant Howald Park",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "A playground stop in Corona del Mar.",
     "toddler": "Choose play features that fit your child’s ability.",
     "prep": "Bring a snack and sun protection.",
@@ -1154,7 +1154,7 @@
   {
     "id": "kidspace",
     "name": "Kidspace Children’s Museum",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "Hands-on play in Pasadena, with indoor and outdoor spaces.",
     "toddler": "The early learning area welcomes newborns, crawlers and early walkers.",
     "prep": "Allow time for the Pasadena drive. Bring socks and check tickets and baby-area hours.",
@@ -1166,7 +1166,7 @@
   {
     "id": "huntington",
     "name": "The Huntington Gardens",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "A full garden day in San Marino with lots of places to explore.",
     "toddler": "Choose a few gardens; the Children’s Garden is designed for ages 2–7.",
     "prep": "Check reservations and closures. Bring a stroller and spare clothes for water play.",
@@ -1178,7 +1178,7 @@
   {
     "id": "la-zoo",
     "name": "Los Angeles Zoo",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A big animal-watching day in Griffith Park.",
     "toddler": "Choose a few animals and leave room for naps and breaks.",
     "prep": "Check admission and bring a stroller, water and sun protection.",
@@ -1190,7 +1190,7 @@
   {
     "id": "safari-park",
     "name": "San Diego Zoo Safari Park",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A full-day wildlife outing in Escondido.",
     "toddler": "Watch animals at your child’s pace; the Africa Tram is an optional stop.",
     "prep": "Bring a stroller and check admission, parking and tram availability.",
@@ -1202,7 +1202,7 @@
   {
     "id": "disneyland",
     "name": "Disneyland Park",
-    "category": "theme park",
+    "category": "Theme parks",
     "description": "Fantasyland, Toontown and a day of Disney sights.",
     "toddler": "Choose gentle attractions marked Any Height and take plenty of breaks.",
     "prep": "Check tickets, park reservations and ride rules. Baby Care Centers offer feeding and changing space.",
@@ -1214,7 +1214,7 @@
   {
     "id": "california-adventure",
     "name": "Disney California Adventure",
-    "category": "theme park",
+    "category": "Theme parks",
     "description": "Pixar sights, a Little Mermaid ride and colorful places to wander.",
     "toddler": "Start with gentle Any Height options; loud or dark rides may not suit your child.",
     "prep": "Check tickets, reservations and attractions. Baby Care Centers offer feeding and changing space; plan nap breaks too.",
@@ -1226,7 +1226,7 @@
   {
     "id": "nhm-los-angeles",
     "name": "Natural History Museum of Los Angeles County",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "Dinosaur skeletons indoors and a wander through the Nature Gardens.",
     "toddler": "Look at a few big animals, then take an outdoor break.",
     "prep": "Allow for the Los Angeles drive. Check tickets, parking and special-exhibit access.",
@@ -1238,7 +1238,7 @@
   {
     "id": "getty-center",
     "name": "Getty Center",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "A tram ride, gardens, art and room for a picnic.",
     "toddler": "Enjoy the outdoor spaces and short gallery visits together.",
     "prep": "Reserve free timed entry; parking costs extra. Check gallery closures and carrier rules.",
@@ -1250,7 +1250,7 @@
   {
     "id": "la-arboretum",
     "name": "Los Angeles County Arboretum",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "A big garden wander with plants and peacocks to spot.",
     "toddler": "Pick a few garden paths and pause often.",
     "prep": "Check tickets and bring a stroller. Keep at least 10 feet from peacocks; never feed them.",
@@ -1262,7 +1262,7 @@
   {
     "id": "descanso-gardens",
     "name": "Descanso Gardens",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "Woodland paths, flowers and model trains to watch.",
     "toddler": "A slow garden stroll works well with a stroller and plenty of breaks.",
     "prep": "Allow for the drive. The passenger train requires riders to be 30 inches tall and sit independently.",
@@ -1274,7 +1274,7 @@
   {
     "id": "san-diego-botanic",
     "name": "San Diego Botanic Garden",
-    "category": "garden",
+    "category": "Gardens & culture",
     "description": "Children’s gardens, unusual plants and little places to explore.",
     "toddler": "Try gentle play in Seeds of Wonder and the lower garden features.",
     "prep": "Check admission and activity dates. Bring spare clothes if water play is available.",
@@ -1286,7 +1286,7 @@
   {
     "id": "birch-la-jolla",
     "name": "Birch Aquarium & La Jolla Shores",
-    "category": "animals",
+    "category": "Museums & aquariums",
     "description": "Watch fish and little blue penguins, then take a beach picnic break.",
     "toddler": "Keep the beach stop to sand play or a blanket break at Kellogg Park.",
     "prep": "Book aquarium tickets and allow for the long drive. Move the car for the beach; aquarium parking is limited to three hours.",
@@ -1298,7 +1298,7 @@
   {
     "id": "new-childrens-museum",
     "name": "The New Children’s Museum",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "Art you can play with in downtown San Diego.",
     "toddler": "Wobbleland has soft food sculptures for infants and children four and under.",
     "prep": "Allow a full travel day with lunch and nap breaks. Check opening days and garage closing time.",
@@ -1310,7 +1310,7 @@
   {
     "id": "fleet-balboa",
     "name": "Fleet Science Center & Balboa Park",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "Hands-on play followed by a gentle garden stroll in Balboa Park.",
     "toddler": "Start in Kid City, made for children five and under.",
     "prep": "Allow for the San Diego drive. Check admission, parking and garden hours; a film is optional.",
@@ -1322,7 +1322,7 @@
   {
     "id": "san-diego-natural-history",
     "name": "San Diego Natural History Museum",
-    "category": "indoor",
+    "category": "Museums & aquariums",
     "description": "A nature museum with a special play space for the youngest visitors.",
     "toddler": "The Backyard is for ages 0–5 and includes a cushioned crawler area.",
     "prep": "Plan for the long drive, lunch and nap breaks. Check admission and current hours.",
@@ -1334,7 +1334,7 @@
   {
     "id": "travel-town",
     "name": "Travel Town & Griffith Park Picnic",
-    "category": "park",
+    "category": "Parks & playgrounds",
     "description": "Big historic trains to see and a relaxed picnic in Griffith Park.",
     "toddler": "Look at the locomotives together; a small train ride is optional.",
     "prep": "Allow for Los Angeles traffic. Check museum and ride hours separately; stay close around tracks.",
@@ -1346,7 +1346,7 @@
   {
     "id": "living-desert",
     "name": "The Living Desert Zoo & Gardens",
-    "category": "animals",
+    "category": "Zoos & farms",
     "description": "A desert animal-watching day in Palm Desert.",
     "toddler": "Choose a few habitats and take shaded breaks along the paved paths.",
     "prep": "A long-drive outing for cooler weather. Buy tickets ahead and check heat, hours and closure notices.",
