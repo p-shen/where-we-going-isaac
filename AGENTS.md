@@ -5,7 +5,7 @@
 - Personal family outing picker: **Where we going, Isaac?**
 - Repository: `p-shen/where-we-going-isaac`.
 - Live site: https://p-shen.github.io/where-we-going-isaac/
-- Standalone static Astro app. Work in this repository, not the former Next Motion AI website. No backend, accounts, or live Google Doc syncing.
+- Standalone static Astro app. Work only in this repository. No backend, accounts, or live Google Doc syncing.
 - Audience: two parents planning outings with a baby/toddler roughly 6 months–2 years old, starting from Irvine, California.
 - The site is public but retains `noindex, nofollow`. This is a search-indexing preference, not access control. Do not add private family information.
 
@@ -56,7 +56,6 @@
 
 - `.github/workflows/deploy.yml` tests, builds and deploys on every push to `main`. **Pushing to main publishes the site.** Publish when explicitly requested or authorized for the current change; otherwise prepare locally or use a branch.
 - GitHub Pages uses `site: https://p-shen.github.io` and `base: /where-we-going-isaac/`. Use `import.meta.env.BASE_URL` for public assets; avoid domain-root `/img/...` links that break under the repository path.
-- Do not copy the old site's CNAME, company navigation, analytics or deployment configuration.
+- Keep hosting self-contained: no custom domain, corporate navigation or analytics.
 - After publishing, check workflow success and the live page/assets. Never claim it is live from a push alone.
-- The old Next Motion URL has a redirect. The user does not want further work on the old site; leave it alone unless explicitly asked.
-- Preserve unrelated local work. Never deploy the former company's whole-site checkout as part of this project.
+- Preserve unrelated local work. Publish only this repository's app and assets.

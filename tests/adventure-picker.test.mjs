@@ -81,5 +81,4 @@ test('built homepage has noindex and repository-relative assets',()=>{
  const html=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
  assert.match(html,/name="robots" content="noindex, nofollow"/);
  assert.match(html,/src="\/where-we-going-isaac\/img\/isaac-logo-96.png"/);
- assert.doesNotMatch(html,/nextmotionai.com/);
 });
