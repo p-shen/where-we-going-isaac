@@ -420,3 +420,98 @@ All 13 IDs and destination names are new versus the repository's original advent
 13. **The Living Desert Zoo & Gardens** — [Official visitor guide](https://www.livingdesert.org/plan-your-visit/) confirms Palm Desert address, advance tickets, paved stroller routes, seasonal hours, exhibits and services. [Homepage](https://www.livingdesert.org/) currently warns weather can close amenities including carousel, splash pad and giraffe feeding. Long drive and large zoo clearly warrant full-day; card explicitly says cooler weather, check heat and closures. No optional animal encounter or splash-pad availability promised.
 
 Editorial caution: Travel Town is the weakest full-day label if the site means time at venue alone. New Children's Museum and the SD Natural History Museum also qualify principally as Irvine day trips; the cards explicitly say long drive and breaks. All have actual baby/toddler value, with no dependence on thrill rides.
+
+# Category merge and expansion opportunities — 2026-12-13
+
+The user approved consolidating the mixed garden/culture category. This is a category-only change: all 113 destinations, stable IDs, source links, outing copy and duration flags remain unchanged. The current taxonomy supersedes the category names in historical sections above.
+
+- **Nature & gardens** combines all eight former Hiking & nature entries with Fullerton Arboretum, Sherman Library & Gardens, The Huntington Gardens, Los Angeles County Arboretum, Descanso Gardens and San Diego Botanic Garden.
+- **Museums & culture** retains all 11 former Museums & aquariums entries and adds Mission San Juan Capistrano, Casa Romantica Cultural Center & Gardens and Getty Center. These mixed destinations are filed by their historic/cultural identity; their garden-focused outing advice remains useful.
+
+| Current category | Half day | Full day | Total |
+| --- | ---: | ---: | ---: |
+| Beaches & coast | 9 | 0 | 9 |
+| Indoor play | 5 | 0 | 5 |
+| Museums & culture | 6 | 8 | 14 |
+| Nature & gardens | 10 | 4 | 14 |
+| Parks & playgrounds | 47 | 1 | 48 |
+| Shopping & strolls | 12 | 0 | 12 |
+| Theme parks | 0 | 3 | 3 |
+| Zoos & farms | 4 | 4 | 8 |
+| **Total** | **93** | **20** | **113** |
+
+## Expansion shortlist
+
+Research checked December 13, 2026 against the official operator, municipality or State Parks sources linked below. These ten destinations are absent from the current collection and are research candidates only; none has been added to the picker. Priority and toddler fit are editorial assessments, not operator age guarantees. Duration suggestions include the Irvine round trip and breaks; tentative classifications require a user decision before addition. No exact hours, prices, drive times or live availability are promised.
+
+User-confirmed duration clarification: outings in Corona and La Habra are full-day trips from Irvine, including iPlayology and the Children's Museum at La Habra. Use `halfDay: false` when adding these candidates; their short venue visits do not make the overall outings half days.
+
+### Indoor play — highest research priority
+
+1. **Kids Empire Costa Mesa — Costa Mesa. Recommended half day; stronger fit for ages 1–2 than infants.**
+   - [Official location page](https://www.kidsempire.com/store-locator/kids-empire-costa-mesa) confirms 901 South Coast Drive at Metro Pointe, a dedicated toddler zone described for ages 1–3, soft blocks and smaller play features. Socks and waivers are required; an adult must remain on site.
+   - Important limit: the published infant-free policy is conditional on accompanying a paying sibling. Confirm admission for an infant-only family before adding copy that suggests the venue works equally well for the entire 6-month–2-year audience. Do not treat the large climbing maze as infant equipment.
+   - Select one useful Kids Empire location rather than padding the pool with near-identical branches. Costa Mesa offers the closest verified candidate found in this review.
+
+2. **iPlayology — Corona. Full day, confirmed by the user.**
+   - [Official venue page](https://www.iplayology.com/) confirms 2785 Cabot Drive, Suite 145, at Dos Lagos; a soft-play area for under-twos; a separate structure for ages 2–5; and short open-play visits as an option.
+   - [Official rules](https://www.iplayology.com/faqs) require children's grip socks, adults' socks, waivers and adult supervision. Private parties can affect public access; check the current calendar.
+   - This has the clearest explicitly verified under-two play area among the new indoor leads, but travel from Irvine makes it less convenient as a quick weather backup than a nearby OC venue.
+
+### Zoos & farms — expand local animal watching
+
+3. **River Street Ranch — San Juan Capistrano. Recommended half day; high priority.**
+   - [Official site](https://riverstreetranch.com/) and [attractions](https://riverstreetranch.com/things-to-do) confirm the animal-focused ranch at 31791 Los Rios Street, farm animals, a guinea pig pen and a playground. The experience is distinct from the existing River Street Marketplace shopping/dining entry across the street.
+   - [Official FAQ](https://riverstreetranch.com/faqs) confirms restrooms with changing stations, variable animal/ride availability and temperature-related animal exhibit changes.
+   - Focus a baby/toddler card on looking at animals with a caregiver. The train, pony and mini-tractor rides are listed for ages 3–10; the train cannot take adults. Do not sell those as features for this app's age range or promise animal contact.
+
+4. **The Reptile Zoo — Fountain Valley. Recommended half day; secondary, viewing-only candidate.**
+   - [Official visitor page](https://thereptilezoo.com/plan-your-visit/) confirms public reptile exhibits at 18818 Brookhurst Street, ticketed entry and wheelchair access. The operator describes a roughly two-hour visit; that is a venue estimate, not the app's total outing duration.
+   - Editorial toddler fit: a short look at moving animals behind exhibit barriers. The venue also markets handling and feeding experiences; those should not form the baby/toddler recommendation. Wheelchair access does not establish stroller storage or a dedicated infant area.
+
+### Beaches & coast — useful nearby additions
+
+5. **Corona del Mar State Beach / Big Corona — Newport Beach. Recommended half day; high priority.**
+   - [City facility listing](https://nbgis.newportbeachca.gov/RecFacilityImages/default.aspx?TAG=FACIL_023) confirms the main beach at 3001 Ocean Boulevard, a parking lot, picnic tables, restrooms, showers and ocean views. [City beach information](https://www.newportbeachca.gov/how-do-i-/find/beach-information?NavID=20286) supplies practical access information.
+   - Editorial fit: sand play, a picnic and looking at the ocean. Distinguish Big Corona from Little Corona's separate access route. Do not describe surf water as protected toddler swimming or claim ordinary stroller access across sand. Check parking and current beach conditions.
+
+6. **Crystal Cove Historic District — Newport Beach / Newport Coast. Recommended half day; conditional on current access.**
+   - [State Parks accessibility page](https://www.parks.ca.gov/AccessibleFeatures/Details/644) places the Historic District in Newport Beach and describes access from Los Trancos, a wheelchair-lift shuttle and the area's steep coastal terrain. [Conservancy parking guidance](https://crystalcove.org/visit/parking-2/) describes the walking route, incline, shuttle and restrooms. Use the specific Historic District / Los Trancos destination, not an ambiguous park-wide map query or the park headquarters address.
+   - The [current State Parks page](https://www.parks.ca.gov/644?page_id=23110), last checked December 12, 2026, reports Historic District impacts from swell and high tides. Hold immediate inclusion until access is rechecked. Shuttle accessibility does not establish whether unfolded strollers can board.
+   - Editorial fit: a short cottage-area wander and beach look when conditions allow. Keep the access caveat; do not recommend tide-pool scrambling or promise a safe water-play area.
+
+### Shopping & strolls — lower priority than play and animals
+
+7. **Lido Marina Village — Newport Beach. Recommended half day.**
+   - [Operator overview](https://www.lidomarinavillage.com/about-us) confirms shopping and waterfront dining at 3434 Via Lido. [Parking page](https://www.lidomarinavillage.com/parking) explains visitor parking and purchase-related validation.
+   - Editorial fit: a short waterside stroll, boat watching and food. Stay close beside the waterfront; do not imply a playground or guaranteed free parking. [Kids Club activities](https://www.lidomarinavillage.com/events/) are date-specific and can require an RSVP, so the ordinary outing must work without one.
+
+8. **Old Towne Orange & Plaza — Orange. Recommended half day.**
+   - [City visitor information](https://www.cityoforange.org/our-city/visitor-information) and [city district overview](https://www.cityoforange.org/business/economic-development/your-business-belongs-here) confirm walkable shopping/dining streets and the central Plaza Park. This is distinct from the existing Hart Park entry.
+   - [Current city parking program](https://www.cityoforange.org/our-city/departments/public-works/paid-parking) confirms paid and time-limited parking; older official maps still mention the pre-launch arrangement, so use the current program page.
+   - Editorial fit: a short look around the plaza and a snack. Account for street crossings and traffic; no blanket stroller-accessibility or restroom claim is established here. Farmers markets and special events are optional calendar items.
+
+### Theme parks — age-sensitive expansion
+
+9. **Adventure City — Anaheim. Tentative half day; user should choose duration before addition.**
+   - [Official visit page](https://www.adventurecity.com/plan-your-visit/) confirms the small theme park at 1238 South Beach Boulevard. [Attraction rules](https://www.adventurecity.com/plan-your-visit/attraction-guidelines/) list no minimum for the express train and carousel, a minimum age of two for Balloon Race, and height limits for several other rides.
+   - This could fill the currently empty half-day theme-park pool if a compact visit matches the family's expectations. Full day remains reasonable if they prefer room for queues, food and naps; do not decide by distance alone.
+   - No stated minimum is not a promise that a particular infant may ride: individual ride restraints, seating and posted rules still govern. Best treated as an older-toddler candidate after checking those rules.
+
+### Museums & culture — one additional lead despite the larger merged pool
+
+10. **The Children's Museum at La Habra — La Habra. Full day, confirmed by the user.**
+    - [Official museum page](https://www.lahabraca.gov/349/Childrens-Museum) and [admissions](https://www.lahabraca.gov/618/Hours-Admissions) confirm public admission at 301 South Euclid Street, including under-two admission. [Family Art Center](https://www.lahabraca.gov/827/Family-Art-Center) confirms caregiver/child art activities.
+    - [City FAQ](https://www.lahabraca.gov/m/faq) explains the annual September renovation closure, with exact dates varying; check the current museum calendar and special closures.
+    - Editorial fit: a short, caregiver-led visit for a walking toddler. This review did not verify a dedicated crawler room; under-two admission alone does not establish one. Choose exhibits and materials suitable for the child's stage.
+
+## Leads held or excluded
+
+- **BubblePOP, Tustin — excluded.** The [operator FAQ](https://www.gobubblepop.com/faq/) explicitly says its brick-and-mortar locations no longer operate; it now offers off-site events. Older recommendations are not evidence of a visitable venue.
+- **Luv 2 Play, Irvine — unverified local operation.** The [franchise site](https://luv2play.com/) describes baby/toddler areas generally, but the Irvine-specific pages could not be verified. Do not apply chain-wide amenities to an unconfirmed local branch.
+- **Little World, Garden Grove — further age-fit checks needed.** The [official homepage](https://littleworldforkids.com/) verifies the Garden Grove location and generally mentions toddlers, but the detailed rules/pricing pages were not accessible in this review. Hold until under-two access and appropriate play space are established; do not list multiple branches as distinct experiences.
+- **Knott's Berry Farm, Buena Park — lower priority for this age range.** Official [Flying Ace](https://www.sixflags.com/knotts/attractions/flying-ace), [Off-Road Rally](https://www.sixflags.com/knotts/attractions/camp-snoopys-off-road-rally) and [Tenderpaw Twister](https://www.sixflags.com/knotts/attractions/snoopys-tenderpaw-twister-coaster) pages show height limits that exclude many babies and younger toddlers. These do not establish that every park attraction has a height minimum. Research suitable experiences further before proposing a full-day card.
+- **OC Zoo and Irvine Park Railroad — no separate additions.** They already belong to the saved Irvine Regional Park & OC Zoo outing; adding more cards for its individual stops would inflate variety.
+- **Parks & playgrounds — low expansion priority.** Forty-eight existing choices already provide substantial coverage. Favor a new play experience or a real geographic gap over more similar neighborhood parks.
+
+Recommended first expansion batch: Kids Empire Costa Mesa (after resolving infant-only admission), River Street Ranch, Big Corona and the Children's Museum at La Habra (full day). iPlayology is the strongest explicitly under-two indoor lead for a full-day plan. Lido and Old Towne can follow for relaxed walks; defer Crystal Cove during current access impacts and choose Adventure City's duration with the user before adding it.

@@ -158,7 +158,7 @@
   {
     "id": "pretend-city",
     "name": "Pretend City",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "A child-sized city for pretend play.",
     "toddler": "Look for Baby Steps sessions for babies up to 18 months.",
     "prep": "Check tickets and the calendar. Baby Steps runs on selected dates.",
@@ -242,7 +242,7 @@
   {
     "id": "discovery-cube",
     "name": "Discovery Cube Orange County",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Hands-on science exploration in Santa Ana.",
     "toddler": "Some exhibits suit older kids; follow your toddler’s curiosity.",
     "prep": "Choose the Orange County campus and check tickets.",
@@ -266,7 +266,7 @@
   {
     "id": "aquarium",
     "name": "Aquarium of the Pacific",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Sea life galleries in Long Beach.",
     "toddler": "A good animal-watching outing with breaks as needed.",
     "prep": "Check ticket and reservation requirements before the drive.",
@@ -326,7 +326,7 @@
   {
     "id": "enc",
     "name": "Environmental Nature Center",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A gentle nature wander in Newport Beach.",
     "toddler": "Look for birds and plants together; a short visit is plenty.",
     "prep": "Public visits are on weekends. Weekdays need membership or a booked program. Butterflies are seasonal.",
@@ -338,7 +338,7 @@
   {
     "id": "san-joaquin-marsh",
     "name": "San Joaquin Marsh",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A quiet birdwatching walk close to home.",
     "toddler": "Try a short out-and-back walk and pause to watch the birds.",
     "prep": "Free entry. Stay on trails and close by the ponds. Follow posted detours.",
@@ -350,7 +350,7 @@
   {
     "id": "muth-center",
     "name": "Peter & Mary Muth Interpretive Center",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "Nature exhibits and a little Back Bay exploration.",
     "toddler": "Try a short walk and follow their curiosity.",
     "prep": "Check interpretive-center hours separately from outdoor trail access.",
@@ -530,7 +530,7 @@
   {
     "id": "mission-sjc",
     "name": "Mission San Juan Capistrano",
-    "category": "Gardens & culture",
+    "category": "Museums & culture",
     "description": "Wander the gardens and look for koi.",
     "toddler": "Follow their curiosity through a short garden visit.",
     "prep": "Check admission and the calendar. Stay close beside ponds.",
@@ -566,7 +566,7 @@
   {
     "id": "aliso-wood-center",
     "name": "Aliso & Wood Canyons Visitor Center",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "Wildlife displays and a little nature exploring.",
     "toddler": "Look at the animal displays together; a short visit is enough.",
     "prep": "Check center hours and nearby trail closures before going.",
@@ -650,7 +650,7 @@
   {
     "id": "ocean-institute",
     "name": "Ocean Institute",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Aquariums and ocean exhibits in Dana Point.",
     "toddler": "Watch fish together and follow staff guidance at touch tanks.",
     "prep": "General admission is on weekends and selected holidays; check tickets.",
@@ -674,7 +674,7 @@
   {
     "id": "casa-romantica",
     "name": "Casa Romantica Cultural Center & Gardens",
-    "category": "Gardens & culture",
+    "category": "Museums & culture",
     "description": "Gardens and a historic house in San Clemente.",
     "toddler": "Make it a short look at plants, colors and garden views.",
     "prep": "Check admission, current public hours and any garden access notices.",
@@ -686,7 +686,7 @@
   {
     "id": "oso-creek",
     "name": "Oso Creek Trail",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A short nature walk from the Character Garden trailhead.",
     "toddler": "Turn around whenever little legs have had enough.",
     "prep": "The full trail network is much longer; stay close beside the creek.",
@@ -758,7 +758,7 @@
   {
     "id": "oneill-regional",
     "name": "O’Neill Regional Park",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A picnic among the trees with optional playground time.",
     "toddler": "Keep the walk short and leave room for a blanket break.",
     "prep": "Check parking fees and weather-related closures; no hike is needed.",
@@ -854,7 +854,7 @@
   {
     "id": "fullerton-arboretum",
     "name": "Fullerton Arboretum",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "Wander among plants and trees from around the world.",
     "toddler": "Point out leaves and pause to watch wildlife.",
     "prep": "Bring drinking water. No picnics; check parking fees and holiday closures.",
@@ -866,7 +866,7 @@
   {
     "id": "shipley-nature",
     "name": "Shipley Nature Center",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A short nature walk among native plants.",
     "toddler": "Look and listen for birds together.",
     "prep": "Check limited opening days and weather closures.",
@@ -902,7 +902,7 @@
   {
     "id": "bowers-museum",
     "name": "Bowers Museum",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "A quiet look around art and cultural exhibits.",
     "toddler": "Keep it short and enjoy looking together.",
     "prep": "Check admission and exhibitions. This is a looking outing, not a play space.",
@@ -974,7 +974,7 @@
   {
     "id": "oak-canyon",
     "name": "Oak Canyon Nature Center",
-    "category": "Hiking & nature",
+    "category": "Nature & gardens",
     "description": "A little woodland walk in Anaheim Hills.",
     "toddler": "Use a carrier for a short trail outing.",
     "prep": "Check center hours. Stay on trails; no stream play.",
@@ -1118,7 +1118,7 @@
   {
     "id": "sherman-gardens",
     "name": "Sherman Library & Gardens",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "A small garden wander among flowers and unusual plants.",
     "toddler": "Look at colors and leaves together at your own pace.",
     "prep": "Check admission and construction updates; some areas may be closed.",
@@ -1154,7 +1154,7 @@
   {
     "id": "kidspace",
     "name": "Kidspace Children’s Museum",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Hands-on play in Pasadena, with indoor and outdoor spaces.",
     "toddler": "The early learning area welcomes newborns, crawlers and early walkers.",
     "prep": "Allow time for the Pasadena drive. Bring socks and check tickets and baby-area hours.",
@@ -1166,7 +1166,7 @@
   {
     "id": "huntington",
     "name": "The Huntington Gardens",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "A full garden day in San Marino with lots of places to explore.",
     "toddler": "Choose a few gardens; the Children’s Garden is designed for ages 2–7.",
     "prep": "Check reservations and closures. Bring a stroller and spare clothes for water play.",
@@ -1226,7 +1226,7 @@
   {
     "id": "nhm-los-angeles",
     "name": "Natural History Museum of Los Angeles County",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Dinosaur skeletons indoors and a wander through the Nature Gardens.",
     "toddler": "Look at a few big animals, then take an outdoor break.",
     "prep": "Allow for the Los Angeles drive. Check tickets, parking and special-exhibit access.",
@@ -1238,7 +1238,7 @@
   {
     "id": "getty-center",
     "name": "Getty Center",
-    "category": "Gardens & culture",
+    "category": "Museums & culture",
     "description": "A tram ride, gardens, art and room for a picnic.",
     "toddler": "Enjoy the outdoor spaces and short gallery visits together.",
     "prep": "Reserve free timed entry; parking costs extra. Check gallery closures and carrier rules.",
@@ -1250,7 +1250,7 @@
   {
     "id": "la-arboretum",
     "name": "Los Angeles County Arboretum",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "A big garden wander with plants and peacocks to spot.",
     "toddler": "Pick a few garden paths and pause often.",
     "prep": "Check tickets and bring a stroller. Keep at least 10 feet from peacocks; never feed them.",
@@ -1262,7 +1262,7 @@
   {
     "id": "descanso-gardens",
     "name": "Descanso Gardens",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "Woodland paths, flowers and model trains to watch.",
     "toddler": "A slow garden stroll works well with a stroller and plenty of breaks.",
     "prep": "Allow for the drive. The passenger train requires riders to be 30 inches tall and sit independently.",
@@ -1274,7 +1274,7 @@
   {
     "id": "san-diego-botanic",
     "name": "San Diego Botanic Garden",
-    "category": "Gardens & culture",
+    "category": "Nature & gardens",
     "description": "Children’s gardens, unusual plants and little places to explore.",
     "toddler": "Try gentle play in Seeds of Wonder and the lower garden features.",
     "prep": "Check admission and activity dates. Bring spare clothes if water play is available.",
@@ -1286,7 +1286,7 @@
   {
     "id": "birch-la-jolla",
     "name": "Birch Aquarium & La Jolla Shores",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Watch fish and little blue penguins, then take a beach picnic break.",
     "toddler": "Keep the beach stop to sand play or a blanket break at Kellogg Park.",
     "prep": "Book aquarium tickets and allow for the long drive. Move the car for the beach; aquarium parking is limited to three hours.",
@@ -1298,7 +1298,7 @@
   {
     "id": "new-childrens-museum",
     "name": "The New Children’s Museum",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Art you can play with in downtown San Diego.",
     "toddler": "Wobbleland has soft food sculptures for infants and children four and under.",
     "prep": "Allow a full travel day with lunch and nap breaks. Check opening days and garage closing time.",
@@ -1310,7 +1310,7 @@
   {
     "id": "fleet-balboa",
     "name": "Fleet Science Center & Balboa Park",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "Hands-on play followed by a gentle garden stroll in Balboa Park.",
     "toddler": "Start in Kid City, made for children five and under.",
     "prep": "Allow for the San Diego drive. Check admission, parking and garden hours; a film is optional.",
@@ -1322,7 +1322,7 @@
   {
     "id": "san-diego-natural-history",
     "name": "San Diego Natural History Museum",
-    "category": "Museums & aquariums",
+    "category": "Museums & culture",
     "description": "A nature museum with a special play space for the youngest visitors.",
     "toddler": "The Backyard is for ages 0–5 and includes a cushioned crawler area.",
     "prep": "Plan for the long drive, lunch and nap breaks. Check admission and current hours.",

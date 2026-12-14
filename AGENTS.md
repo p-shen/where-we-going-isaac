@@ -50,6 +50,7 @@
 - Keep selection without replacement until the eligible pool is exhausted. Handle empty and singleton pools and switching modes.
 - Baseline at migration: 113 outings, 93 half-day and 20 full-day. These counts may grow; do not hard-code them into UI behavior.
 - User-confirmed full-day choices include Aquarium of the Pacific, Kidspace, Huntington Gardens, LA Zoo, and Travel Town plus a Griffith Park picnic. San Diego Zoo, Safari Park and LEGOLAND are full-day trips.
+- Outings in Corona and La Habra are full-day trips from Irvine, even when the venue visit is short.
 - For genuinely ambiguous new classifications, present a short recommendation and let the user choose. Do routine research independently.
 
 ## Publishing and scope
